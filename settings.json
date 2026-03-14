@@ -1,0 +1,71 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Default Dark Modern",
+  // editor text warp setup
+  "editor.rulers": [
+    88
+  ],
+  "editor.wordWrap": "bounded",
+  "editor.wordWrapColumn": 88,
+  "editor.wrappingIndent": "same",
+  // pytho format setup
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true
+  },
+  "python.terminal.activateEnvironment": true,
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  // this is needed for fast env activation
+  "python-envs.terminal.autoActivationType": "shellStartup",
+  "isort.args": [
+    "--profile",
+    "black"
+  ],
+  "autoDocstring.docstringFormat": "numpy",
+  "editor.accessibilitySupport": "off",
+  // jupyter notebook setup
+  "notebook.formatOnSave.enabled": true,
+  "notebook.output.wordWrap": true,
+  "explorer.confirmDragAndDrop": false,
+  // gitlens ai setup
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "python.analysis.autoFormatStrings": true,
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "explorer.confirmDelete": false,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "makefile.configureOnOpen": false,
+  "settingsSync.ignoredExtensions": [],
+  "python.analysis.completeFunctionParens": true,
+  "python.analysis.inlayHints.callArgumentNames": "partial",
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.typeCheckingMode": "standard",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "git.confirmSync": false,
+  "chat.viewSessions.orientation": "stacked",
+  "editor.formatOnSave": true,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+  },
+  "claudeCode.preferredLocation": "panel",
+  "chat.fontSize": 14,
+  "chat.tools.urls.autoApprove": {
+    "https://www.anthropic.com": true,
+    "https://*.anthropic.com": true,
+    "https://*.claude.com": true,
+    "https://google.github.io": true
+  }
+}
